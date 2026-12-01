@@ -37,6 +37,8 @@ Cursando o 2º semestre de Análise e Desenvolvimento de Sistemas (ADS). Focada 
   <img width="12" />
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" height="30" alt="Microsoft Server logo" />
   <img width="12" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" height="30" alt="PostgreSQL logo" />
+  <img width="12" />
 </div><br>
 
 <div align="center">
